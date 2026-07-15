@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3em007/v1
 canonical_location: https://kanripo.org/bkk/KR3em007/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 醫宗金鑑·眼科心法要訣
   identifiers:
@@ -17,13 +17,13 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR3em007_001.yaml, hash: 'sha256:1a6e2954f59708e14c0570338e853062b2a38435529540528430abd37653ef02'}
-  - {seq: 2, filename: KR3em007_002.yaml, hash: 'sha256:e1194e2d2bce32144d96cdc28de0b26a3126c055dacc795a36bf980fd3de7e58'}
-  - {seq: 0, filename: KR3em007_000.yaml, hash: 'sha256:2654d29e69fc2424cd5e1f2a54e310b9009be96c5ca23b38a4b3dcbdcf40feff'}
+  - {seq: 1, filename: KR3em007_001.yaml, hash: 'sha256:228c9c04379ad5899caffd20806930408844d6928800814667c9bdec1664df00'}
+  - {seq: 2, filename: KR3em007_002.yaml, hash: 'sha256:ae9b19eb03ce7f657552b4703bfbaf9e26b40aa71e84c1faa81c58aa46126349'}
+  - {seq: 0, filename: KR3em007_000.yaml, hash: 'sha256:35fb5b37ab66f704d0b7e73fbdea11c8ce55fe0aad87e341f176e104264244d3'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3em007_001.markers.yaml, hash: 'sha256:a84a86545f5efb11b9a170cf145ad612dadf14bafba31f77c983f6d9c2215a3a'}
-  - {seq: 2, role: markers, filename: assets/KR3em007_002.markers.yaml, hash: 'sha256:8c33a27a8ea9bbd19d1d067b43f8d3c8a36daeee53890ecca70afc68d854f489'}
-  - {seq: 0, role: markers, filename: assets/KR3em007_000.markers.yaml, hash: 'sha256:5830bed5c679e51e4fb29cfb67d2b0cc3de9bbe54f693ef82e89d5b4de05c03d'}
+  - {seq: 1, role: markers, filename: assets/KR3em007_001.markers.yaml, hash: 'sha256:8940924f69f7b6f3fa17f506f6be0e518ffb0356c9f891e588e8169a658d9ad5'}
+  - {seq: 2, role: markers, filename: assets/KR3em007_002.markers.yaml, hash: 'sha256:d5eb7943d17dd42d29fd208d0fa496c68a793b20511bed5c7ada5bfa2813e2c5'}
+  - {seq: 0, role: markers, filename: assets/KR3em007_000.markers.yaml, hash: 'sha256:69ae2109633561d9995d01f829ba38df406926347a5242ba3d016512e0e84073'}
 table_of_contents:
 - ref:
     seq: 1
@@ -1065,4 +1065,7 @@ table_of_contents:
   label: 附外治方
   type: section
   level: 1
-hash: sha256:7ad00edc8618a0f4f49d7428b0ee6d62cff4afa2f056e4e0284ab75febd1e842
+hash: sha256:0373c218bdaddd90a345c05bc1312526bade59677d54d5291a3a6c79c175833c
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
